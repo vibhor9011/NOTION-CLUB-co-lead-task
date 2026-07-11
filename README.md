@@ -3,7 +3,7 @@ CO LEAD TASK
 # Notion Club Website
 
 ## Overview
-This repository contains the source code for the official Notion Club website. The project was designed and built to reflect the club's vision, activities, and community[cite: 1]. It serves as a central digital hub for members to organize, collaborate, and innovate.
+This repository contains the source code for the official Notion Club website (CO-LEAD TASK). The project was designed and built to reflect the club's vision, activities, and community[cite: 1]. It serves as a central digital hub for members to organize, collaborate, and innovate.
 
 ## Features
 * **Responsive Design:** Fully optimized layouts for Desktop, Tablet, and Mobile viewing experiences[cite: 1].
@@ -27,10 +27,10 @@ This repository contains the source code for the official Notion Club website. T
 * **Vanilla JavaScript:** DOM manipulation and time-based calculations.
 
 ## Deployment
-This project is configured for seamless deployment on platforms like Vercel or Netlify[cite: 1]. 
+This project is live on Vercel. 
 
 **Live Project Link:** `[INSERT_YOUR_LIVE_LINK_HERE]`
 
 ## Author
 **Vibhor Srivastava**  
-VIT Bhopal
+25MIM10093
