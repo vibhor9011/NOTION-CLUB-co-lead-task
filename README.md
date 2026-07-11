@@ -3,23 +3,23 @@ CO LEAD TASK
 # Notion Club Website
 
 ## Overview
-This repository contains the source code for the official Notion Club website (CO-LEAD TASK). The project was designed and built to reflect the club's vision, activities, and community[cite: 1]. It serves as a central digital hub for members to organize, collaborate, and innovate.
+This repository contains the source code for the official Notion Club website (CO-LEAD TASK). The project was designed and built to reflect the club's vision, activities, and community. It serves as a central digital hub for members to organize, collaborate, and innovate.
 
 ## Features
-* **Responsive Design:** Fully optimized layouts for Desktop, Tablet, and Mobile viewing experiences[cite: 1].
-* **Modern UI/UX:** A clean, dark-themed aesthetic featuring smooth scroll behaviors, hover effects, and CSS animations[cite: 1].
-* **Event Countdown:** A dynamic, real-time JavaScript timer tracking the time remaining until the next major workshop[cite: 1].
-* **Interactive FAQ:** An accordion-style Frequently Asked Questions section for easy navigation[cite: 1].
-* **Well-Documented Code:** Maintained with a proper folder structure and comprehensive inline comments for future scalability[cite: 1].
+* **Responsive Design:** Fully optimized layouts for Desktop, Tablet, and Mobile viewing experiences.
+* **Modern UI/UX:** A clean, dark-themed aesthetic featuring smooth scroll behaviors, hover effects, and CSS animations.
+* **Event Countdown:** A dynamic, real-time JavaScript timer tracking the time remaining until the next major workshop.
+* **Interactive FAQ:** An accordion-style Frequently Asked Questions section for easy navigation.
+* **Well-Documented Code:** Maintained with a proper folder structure and comprehensive inline comments for future scalability.
 
 ## Mandatory Sections Included
-* Home[cite: 1]
-* About Us[cite: 1]
-* Our Team[cite: 1]
-* Events[cite: 1]
-* Gallery[cite: 1]
-* Contact Us[cite: 1]
-* Join the Club[cite: 1]
+* Home
+* About Us
+* Our Team
+* Events
+* Gallery
+* Contact Us
+* Join the Club
 
 ## Tech Stack
 * **HTML5:** Semantic structure and content.
