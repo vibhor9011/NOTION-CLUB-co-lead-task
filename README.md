@@ -29,7 +29,7 @@ This repository contains the source code for the official Notion Club website (C
 ## Deployment
 This project is live on Vercel. 
 
-**Live Project Link:** `[INSERT_YOUR_LIVE_LINK_HERE]`
+**Live Project Link:** `https://notion-club-co-lead-task.vercel.app/`
 
 ## Author
 **Vibhor Srivastava**  
